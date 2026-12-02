@@ -1,0 +1,62 @@
+[
+  {
+    "name": "to_celsius",
+    "description": "Convert a Fahrenheit observation to Celsius.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fahrenheit": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "fahrenheit"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "celsius": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "celsius"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    }
+  },
+  {
+    "name": "to_fahrenheit",
+    "description": "Convert a Celsius observation to Fahrenheit.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "celsius": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "celsius"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "fahrenheit": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "fahrenheit"
+      ],
+      "$schema": "http://json-schema.org/draft-07/schema#"
+    }
+  }
+]

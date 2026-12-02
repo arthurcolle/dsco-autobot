@@ -1,0 +1,8 @@
+[
+  {
+    "id": "weather",
+    "kind": "local",
+    "module": "weather.ts",
+    "manifest": "weather.tools.json"
+  }
+]
